@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+database/*.db
+database/*.db-wal
+database/*.db-shm
+ai/saved_model/backups/
+.env
+.DS_Store
+Thumbs.db
